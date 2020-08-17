@@ -7,8 +7,8 @@
     "test": "test"
   },
   "scripts": {
-    "dev": "lite-server",
-    "start": "http-server ./src -p $PORT",
+    "dev": "node init && lite-server",
+    "start": "node init && http-server ./src -p $PORT",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
