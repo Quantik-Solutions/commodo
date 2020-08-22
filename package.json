@@ -7,9 +7,9 @@
     "test": "test"
   },
   "scripts": {
-    "dev": "lite-server",
-    "start": "http-server ./src -p $PORT",
-    "ctest": "npx buidler test test/**/*.test.js",
+    "dev": "node init && lite-server",
+    "start": "node init && http-server ./src -p $PORT",
+    "ctest": "npx buidler test",
     "ttest": "truffle test",
     "ccompile": "npx buidler compile"
   },
